@@ -8,7 +8,7 @@
 đặt mục tiêu (nợ, tích lũy, hưu trí, quỹ dự phòng), tính khoản góp hằng tháng, theo dõi thu – chi 12 tháng
 và đối chiếu thu nhập cần có với lộ trình nghề nghiệp. Dữ liệu được lưu trên Cloud Firestore khi người dùng bấm **Lưu**.
 
-Trang chạy tại: <https://lm-haketo.github.io/financials-plan>
+Trang chạy tại: <https://financial-plan-web.vercel.app>
 
 ## Tính năng chính
 
